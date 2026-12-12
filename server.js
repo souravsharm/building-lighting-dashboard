@@ -19,7 +19,8 @@ app.set(  {"Allow-access-Allow-Origin": '*'});
 
 
 
-let DatabaseURL = 'mongodb+srv://souravsharma:Mongodb001@sit314.ainmhmk.mongodb.net/myDatabase?retryWrites=true&w=majority';
+const DatabaseURL = process.env.MONGODB_URI;
+if (!DatabaseURL) throw new Error('Set MONGODB_URI before starting the dashboard.');
 const connectParameters = {
     useNewURLParser: true,
     useUnifiedTopology: true

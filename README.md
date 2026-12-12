@@ -10,4 +10,4 @@ A Node.js application for browsing buildings and storing LED settings. Express h
 
 ## Local setup
 
-Install the dependencies with `npm install`. Configure a development MongoDB connection and use a database with an initial LED record, since the read route expects one. Run `node server.js` and open `http://localhost:3000/buildings` unless you set a different port. The dashboard records settings. Physical device control requires a separate integration.
+Install the dependencies with `npm install`. Set the `MONGODB_URI` environment variable to a private development connection string and use a database with an initial LED record, since the read route expects one. Run `node server.js` and open `http://localhost:3000/buildings` unless you set a different port. The dashboard records settings. Physical device control requires a separate integration.
